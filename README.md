@@ -63,17 +63,17 @@ CHATAPP/
 1. **Prerequisites**: Python 3.x installed on your system
 
 2. **Generate Development Certificates** (first time only):
-   `ash
+   `bash
    python security/generate_dev_cert.py
    `
 
 3. **Start the Server**:
-   `ash
+   `bash
    python run_server.py
    `
 
 4. **Start Clients**:
-   `ash
+   `bash
    python run_client.py
    `
    - For additional clients, run the command in separate terminals
@@ -94,7 +94,8 @@ CHATAPP/
 - **Backward Compatibility**: Also supports legacy SHA-256 hashes (for existing data migration)
 - **Schema**: 
   - users table: username (UNIQUE), password_hash (TEXT), created_at
-  - messages table: sender_id, eceiver_id (nullable for broadcasts), ody, 	s
+  - messages table: sender_id, 
+eceiver_id (nullable for broadcasts), ody, 	s
   - Foreign key constraints maintain referential integrity
 
 ### Transport Security
