@@ -1,0 +1,17 @@
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+.spyproject/
+%TEMP%/
+.git_upload/
+
+*.db
+*.sqlite
+*.sqlite3
+
+security/certs/*.key
+security/certs/*.crt
